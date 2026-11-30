@@ -308,6 +308,7 @@ A curated list of amazingly awesome awesomeness.
 	- [React Native](https://github.com/jondot/awesome-react-native)
 	- [README](https://github.com/matiassingers/awesome-readme)
 	- [Regex](https://github.com/aloisdg/awesome-regex)
+ 	- [Release Management](https://github.com/miguelsalva/awesome-release-management)
 	- [Remote Job](https://github.com/lukasz-madon/awesome-remote-job)
 	- [Remote Work](https://github.com/hugo53/awesome-RemoteWork)
 	- [REST](https://github.com/marmelab/awesome-rest)
