@@ -353,6 +353,7 @@ A curated list of amazingly awesome awesomeness.
 		- [JMeter](https://github.com/aliesbelik/awesome-jmeter)
 	- [Threat Intelligence](https://github.com/hslatman/awesome-threat-intelligence)
 	- [Tools](https://github.com/cjbarber/ToolsOfTheTrade)
+	- [MCP Servers](https://github.com/theluckystrike/mcp-servers)
 	- [Twilio](https://github.com/Twilio-org/awesome-twilio)
 	- [Unity](https://github.com/RyanNielson/awesome-unity)
 	- [UI Styleguide](https://github.com/kevinwuhoo/ui-styleguides)
