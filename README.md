@@ -198,6 +198,7 @@ A curated list of amazingly awesome awesomeness.
 	- [Design Tools](https://github.com/LisaDziuba/Awesome-Design-Tools)
 	- [Design](https://github.com/gztchan/awesome-design)
 	- [Dev Env](https://github.com/jondot/awesome-devenv)
+	- [Developer Toolkit A–Z](https://github.com/uniqueopensource/developerfieldbook)
 	- [DevOps](https://github.com/joubertredrat/awesome-devops)
 	- [DevSecOps](https://github.com/TaptuIT/awesome-devsecops)
 	- [Django](https://github.com/wsvincent/awesome-django)
