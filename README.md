@@ -218,6 +218,7 @@ A curated list of amazingly awesome awesomeness.
 	- [Free Open Source Software (FOSS)](https://github.com/ishanvyas22/awesome-open-source-systems)
 	- [Fraud Detection Papers](https://github.com/benedekrozemberczki/awesome-fraud-detection-papers)
 	- [Free Services](https://github.com/ripienaar/free-for-dev)
+ - [Awesome Free AI & Cloud Resources](https://github.com/wodeai956-ops/awesome-free-ai-resources) - Free AI APIs, GPU, VPS and tools, each verified against the official page with quotas and verification dates.
 	- Frontend
 		- [by @dypsilon](https://github.com/dypsilon/frontend-dev-bookmarks)
 		- [by @moklick](https://github.com/moklick/frontend-stuff)
